@@ -1,6 +1,6 @@
 // Offline support: network first (so a new deck.js / index.html shows up right away), cached copy when offline.
 // Only this site's own files are cached; GitHub sync requests pass straight through.
-const CACHE = 'recall-a777867-mxmxdnnp';
+const CACHE = 'recall-6b254fa-mxo1plcv';
 const FILES = ['./', 'index.html', 'deck.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
